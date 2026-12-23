@@ -1,0 +1,48 @@
+{
+  "source": "/整车装配体_低位.step (2026-12-10 library version)",
+  "updated_design": "Two opposed curved radial blades (180 degrees apart), hub and blades fused into one solid; original triangular rotor plates and three roller assemblies removed; new ground-hugging curved guide chute replaces original guide plate.",
+  "rotor": {
+    "single_solid": true,
+    "blade_count": 2,
+    "blade_spacing_deg": 180,
+    "blade_radial_range_mm": [
+      15,
+      67
+    ],
+    "blade_thickness_mm": 4,
+    "axial_width_mm": 146,
+    "hub_outer_diameter_mm": 36,
+    "hub_length_mm": 146,
+    "provisional_bore_diameter_mm": 20.2
+  },
+  "rotor_bbox_mm": [
+    -287.677,
+    -73.0,
+    35.191,
+    -240.323,
+    73.0,
+    164.809
+  ],
+  "guide_chute": {
+    "single_solid": true,
+    "overall_length_mm": 131,
+    "outer_width_mm": 157,
+    "floor_width_mm": 151,
+    "floor_thickness_mm": 3,
+    "sidewall_thickness_mm": 3,
+    "sidewall_height_mm": 34,
+    "front_bottom_z_mm": 0,
+    "rear_end_z_mm": 101
+  },
+  "guide_chute_bbox_mm": [
+    -313.0,
+    -78.5,
+    -0.001,
+    -182.05,
+    78.5,
+    135.805
+  ],
+  "rotor_guide_clearance": "No solid intersection at 0, 45, 90, and 135 degrees. This is a coarse sampled check, not a continuous kinematic proof.",
+  "assembly": "Original assembly retained except old guide plate (solid 42), old roller assemblies and triangular side plates (solids 136–175); replaced by new rotor and chute. Total solids expected: 141.",
+  "limitations": "Preliminary editable CAD only. Central bore Ø20.2 mm is an assumption and must be measured against the actual retained drive shaft/coupler. Shaft anti-rotation/retention, hub interface, strength, M2006 torque, continuous sweep, ball/bag flow and field ground clearance are not released for manufacture."
+}

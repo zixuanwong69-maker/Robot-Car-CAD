@@ -1,0 +1,53 @@
+{
+  "revision": "R2",
+  "basis": "整车装配体_低位.step + 已有双叶一体式叶轮.step + 地面贴合式导料板.step",
+  "rotor": {
+    "blades": 2,
+    "spacing_deg": 180,
+    "radial_range_mm": [
+      18,
+      73
+    ],
+    "curvature_sweep_deg": 38,
+    "thickness_mm": 4,
+    "axial_blade_width_mm": 146,
+    "hub_diameter_mm": 36,
+    "hub_core_length_mm": 160,
+    "end_boss_diameter_mm": 34,
+    "end_boss_length_mm": 8,
+    "central_bore_diameter_mm": 8,
+    "end_holes_each_end": 4,
+    "hole_diameter_mm": 4.3,
+    "hole_pitch_radius_mm": 11.5,
+    "original_pitch_radius_mm": 11.0,
+    "pitch_radius_change_mm": 0.5,
+    "axis_center_xyz_mm": [
+      -264,
+      0,
+      100
+    ],
+    "axis_direction": "Y"
+  },
+  "guide_plate": {
+    "front_floor_cut_x_mm": [
+      -313,
+      -264
+    ],
+    "cut_length_mm": 49,
+    "cut_width_mm": 151,
+    "retained": "left/right side walls and rear curved ramp"
+  },
+  "checks": {
+    "rotor_guide_static_intersection": "none at 15-degree increments, 24 poses",
+    "rotor_retained_nearby_vehicle_solids": "no volumetric intersection detected in bbox-filtered checks",
+    "guide_retained_nearby_vehicle_solids": "no volumetric intersection detected in bbox-filtered checks",
+    "ball_45mm": "channel-width geometric fit; dynamic pickup not proven",
+    "sandbag_60mm": "channel-width geometric fit; dynamic pickup not proven"
+  },
+  "limitations": [
+    "not a manufacturing release",
+    "actual motor shaft interface and fasteners require physical measurement",
+    "no frictional/deformable-object dynamics simulation yet",
+    "strength and motor torque checks not completed"
+  ]
+}

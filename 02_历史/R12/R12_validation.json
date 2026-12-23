@@ -1,0 +1,168 @@
+{
+  "old_mount_index": 19,
+  "hole_centers": [
+    [
+      111.0,
+      25.0
+    ],
+    [
+      166.0,
+      25.0
+    ],
+    [
+      111.0,
+      70.0
+    ],
+    [
+      166.0,
+      70.0
+    ]
+  ],
+  "camera_bbox": [
+    104.5,
+    172.5,
+    22.5,
+    72.5,
+    109.0,
+    129.0
+  ],
+  "camera_center_height_mm": 119.0,
+  "collision_rows": [],
+  "nearest_clearances": [
+    [
+      1.5,
+      "bracket",
+      18,
+      [
+        100.0,
+        170.0,
+        -76.0,
+        18.0,
+        68.0,
+        88.0
+      ]
+    ],
+    [
+      7.2111,
+      "bracket",
+      29,
+      [
+        112.0,
+        158.0,
+        80.0,
+        96.3,
+        23.0,
+        62.0
+      ]
+    ],
+    [
+      8.0,
+      "bracket",
+      47,
+      [
+        92.0,
+        117.0,
+        84.0,
+        129.8,
+        77.0,
+        254.61
+      ]
+    ],
+    [
+      8.8,
+      "bracket",
+      50,
+      [
+        -115.0,
+        119.0,
+        84.8,
+        129.8,
+        68.0,
+        77.0
+      ]
+    ],
+    [
+      11.5,
+      "camera",
+      47,
+      [
+        92.0,
+        117.0,
+        84.0,
+        129.8,
+        77.0,
+        254.61
+      ]
+    ],
+    [
+      16.1245,
+      "bracket",
+      46,
+      [
+        66.0,
+        86.0,
+        84.0,
+        129.8,
+        77.0,
+        263.06
+      ]
+    ]
+  ],
+  "insert_intersections": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "step_checks": [
+    {
+      "file": "R12_简化一体式相机支架_PLA.step",
+      "solids": 1,
+      "expected": 1,
+      "valid": true
+    },
+    {
+      "file": "R12_相机外形占位_68x50x20.step",
+      "solids": 1,
+      "expected": 1,
+      "valid": true
+    },
+    {
+      "file": "R12_相机支架与M3螺钉铜螺母装配.step",
+      "solids": 9,
+      "expected": 9,
+      "valid": true
+    }
+  ],
+  "assembly_reimport_checks": [
+    {
+      "file": "R12_整车总装_含相机占位.step",
+      "solids": 162,
+      "valid": true
+    },
+    {
+      "file": "R12_整车总装_不含相机占位.step",
+      "solids": 161,
+      "valid": true
+    }
+  ],
+  "exact_clearances_mm": {
+    "bracket_to_adjacent_left_mount": 1.5,
+    "bracket_to_hopper_near_side": 8.544,
+    "camera_to_hopper_near_side": 12.5,
+    "bracket_to_lower_frame": 7.211,
+    "bracket_to_other_hopper_side": 8.8
+  },
+  "base_screw_to_chassis_intersection_volumes_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "notes": [
+    "The camera is a reference envelope, not a supplied camera solid.",
+    "Lens direction assumed toward vehicle front (-X).",
+    "Camera body centre/target optical centre height set to Z=119 mm.",
+    "Two 2.5 mm nylon cable ties are required but are not included in STEP."
+  ]
+}

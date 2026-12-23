@@ -1,0 +1,6 @@
+*.step binary
+*.STEP binary
+*.stl binary
+*.png binary
+*.pdf binary
+INDEX.csv -text
